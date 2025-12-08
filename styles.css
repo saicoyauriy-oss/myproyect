@@ -1,0 +1,15 @@
+.btn-enviar{
+    position:absolute;
+    right:0;       /* 👉 Se pega a la derecha */
+    bottom:-10px;  /* 👉 Ajusta la altura */
+    padding:13px 40px;
+    background:#ca6a42;
+    color:white;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+
+
+
